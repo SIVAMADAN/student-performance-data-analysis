@@ -1,0 +1,18 @@
+STUDENT PERFORMANCE DATA ANALYSIS - SUMMARY
+Dataset: UCI Student Performance, Mathematics file
+Source: https://archive.ics.uci.edu/dataset/320/student+performance
+License: CC BY 4.0
+
+Number of records: 395
+Number of original columns: 33
+Average G1: 10.91
+Average G2: 10.71
+Average G3: 10.42
+Highest G3: 20
+Lowest G3: 0
+Pass count (G3 >= 10): 265
+Fail count (G3 < 10): 130
+Missing values: 0
+Duplicate rows in original data: 0
+
+Note: Descriptive associations do not establish causation.
